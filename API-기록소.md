@@ -14,10 +14,10 @@
 
 > GET /api/air-quality
 
-| Name | Type | Description |
-|:-:|:-:|:-:|
-| latitude | double |  위도 |
-| longitude | double | 경도 |
+| Name | Type | Description | required |
+|:-:|:-:|:-:|:-:|
+| latitude | double |  위도 | false |
+| longitude | double | 경도 | false |
 
 ##### Sample Response
 
@@ -76,9 +76,9 @@
 
 > GET /api/forecast
 
-| Name | Type | Description |
-|:-:|:-:|:-:|
-| - | - |  - |
+| Name | Type | Description | required |
+|:-:|:-:|:-:|:-:|
+| - | - |  - | - |
 
 ##### Sample Response
 
