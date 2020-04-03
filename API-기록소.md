@@ -74,7 +74,7 @@
 
 ##### Request URL
 
-> GET /api/air/quality
+> GET /api/forecast
 
 | Name | Type | Description |
 |:-:|:-:|:-:|
