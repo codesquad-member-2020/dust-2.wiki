@@ -12,7 +12,10 @@
 
 ##### Request URL
 
-> GET /api/air-quality
+> GET 
+host ec2-15-165-109-219.ap-northeast-2.compute.amazonaws.com  
+port 8080  
+path /api/air-quality  
 
 | Name | Type | Description | required |
 |:-:|:-:|:-:|:-:|
@@ -74,7 +77,10 @@
 
 ##### Request URL
 
-> GET /api/forecast
+> GET 
+host ec2-15-165-109-219.ap-northeast-2.compute.amazonaws.com  
+port 8080  
+path /api/forecast  
 
 | Name | Type | Description | required |
 |:-:|:-:|:-:|:-:|
