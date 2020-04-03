@@ -13,10 +13,10 @@
 ##### Request URL
 
 ```
-**method** GET 
-**host** ec2-15-165-109-219.ap-northeast-2.compute.amazonaws.com  
-**port** 8080  
-**path** /api/air-quality  
+method GET 
+host ec2-15-165-109-219.ap-northeast-2.compute.amazonaws.com  
+port 8080  
+path /api/air-quality  
 ```
 
 | Name | Type | Description | required |
