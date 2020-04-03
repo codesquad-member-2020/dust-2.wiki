@@ -12,7 +12,7 @@
 
 ##### Request URL
 
-> GET /api/air/quality
+> GET /api/air-quality
 
 | Name | Type | Description |
 |:-:|:-:|:-:|
